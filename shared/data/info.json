@@ -1,0 +1,95 @@
+{
+  "longitude": -119.77867499999999,
+  "input_id": "48f98cb7-6f58-4882-9724-5d6d412eba8b",
+  "link": "https://www.google.com/maps/place/J+Ruiz+Construction/data=!4m7!3m6!1s0x80945f7272b69bb5:0xe72c3a845c858bf3!8m2!3d36.714454!4d-119.778675!16s%2Fg%2F11vjppbhzd!19sChIJtZu2cnJflIAR84uFXIQ6LOc?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "16657753461898972147",
+  "title": "J Ruiz Construction",
+  "categories": [
+    "General contractor"
+  ],
+  "category": "General contractor",
+  "address": "2386 S Sarah St, Fresno, CA 93706",
+  "open_hours": {
+    "Friday": [
+      "Open 24 hours"
+    ],
+    "Monday": [
+      "Open 24 hours"
+    ],
+    "Saturday": [
+      "Open 24 hours"
+    ],
+    "Sunday": [
+      "Closed"
+    ],
+    "Thursday": [
+      "Open 24 hours"
+    ],
+    "Tuesday": [
+      "Open 24 hours"
+    ],
+    "Wednesday": [
+      "Open 24 hours"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "(559) 394-4179",
+  "plus_code": "P67C+QG Fresno, California",
+  "review_count": 0,
+  "review_rating": 0,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+  },
+  "latitude": 36.714453999999996,
+  "longtitude": -119.77867499999999,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjQbXl0Xinaht0Kmtwzb7qsN7x0ZD-sUi8NjuoOIpnN2ZtVqE1zTCdzQDJzfbs_xJkmkyz54vHEpPu5l2ix3-nzqGKFhnhBHjxCTMCy0EEgN-nyfHpb-zIZdIOXAWo7LVFly4Y=w408-h304-k-no",
+  "timezone": "America/Los_Angeles",
+  "price_range": "",
+  "data_id": "0x80945f7272b69bb5:0xe72c3a845c858bf3",
+  "street_view_url": "",
+  "place_id": "ChIJtZu2cnJflIAR84uFXIQ6LOc",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "111472514221735056003",
+    "name": "J Ruiz Construction (Owner)",
+    "link": "https://www.google.com/maps/contrib/111472514221735056003"
+  },
+  "complete_address": {
+    "borough": "Edison",
+    "street": "2386 S Sarah St",
+    "city": "Fresno",
+    "postal_code": "93706",
+    "state": "California",
+    "country": "US"
+  },
+  "credit_cards_accepted": null,
+  "about": [
+    {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "options": [
+        {
+          "name": "Wheelchair accessible parking lot",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "user_reviews": [],
+  "user_reviews_extended": null,
+  "emails": null
+}
